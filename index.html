@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Signalpen — promo copy for independent local businesses</title>
-<meta name="description" content="Signalpen writes the December push for independent local businesses: a three-email promo sequence and a rewritten Google Business Profile description, written from your own listings and site. $495, paid in full up front, delivered in 72 hours.">
+<title>Signalpen — copywriting for independent businesses</title>
+<meta name="description" content="Signalpen writes promotional emails and business descriptions for independent businesses: three promo emails and an optimized Google Business Profile description, written from your own listings and your own site. $495, paid in full up front, delivered in 72 hours.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
@@ -123,6 +123,14 @@
   .items p{margin:0;color:var(--ink-soft);max-width:40rem}
   .items .excluded{color:var(--muted);font-size:15.5px;margin-top:6px}
 
+  /* ---------- use cases: a two-column ledger ---------- */
+  .cases{margin:26px 0 0;border-top:1px solid var(--rule)}
+  .case{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:clamp(14px,3vw,34px);padding:19px 0;border-bottom:1px solid var(--rule)}
+  @media (max-width:700px){.case{grid-template-columns:1fr;gap:6px}}
+  .case .what{font:600 17px/1.35 var(--sans);letter-spacing:-.005em}
+  .case .why{font-size:16.5px;color:var(--ink-soft)}
+  .case .why b{color:var(--ink);font-weight:600}
+
   /* ---------- steps ---------- */
   .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--rule)}
   @media (max-width:760px){.steps{grid-template-columns:1fr}}
@@ -132,6 +140,21 @@
   .steps .n{font:500 13px/1 var(--mono);color:var(--accent);display:block;margin-bottom:12px}
   .steps p{margin:0;color:var(--ink-soft);font-size:16px}
 
+  /* ---------- portfolio: specimens, not a card grid ---------- */
+  .specimens{list-style:none;margin:8px 0 0;padding:0;border-top:1px solid var(--rule)}
+  .specimens li{padding:30px 0 34px;border-bottom:1px solid var(--rule)}
+  .spec-head{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;margin-bottom:4px}
+  .spec-head .who{font:600 21px/1.25 var(--serif);letter-spacing:-.012em}
+  .spec-head .trade{font:500 12.5px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .spec-head .job{font:500 12.5px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-left:auto}
+  .spec-note{font-size:15px;color:var(--muted);margin:0 0 18px}
+  .spec-block{margin:0 0 16px;padding:16px 18px;border:1px solid var(--rule);background:var(--paper-2)}
+  .spec-block:last-of-type{margin-bottom:0}
+  .spec-label{font:500 11.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 9px}
+  .spec-block p{margin:0;font-size:15.5px;line-height:1.62;color:var(--ink-soft);white-space:pre-line}
+  .spec-block p b{color:var(--ink)}
+  .spec-fict{font-size:13.5px;color:var(--muted);margin:14px 0 0}
+
   /* ---------- comparison ---------- */
   .compare{margin:26px 0 0;border:1px solid var(--rule);background:var(--paper-2)}
   .compare-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;padding:17px 22px;border-bottom:1px solid var(--rule);align-items:baseline}
@@ -140,6 +163,16 @@
   .compare-row .amount{font:500 17px/1 var(--sans);font-variant-numeric:tabular-nums;white-space:nowrap}
   .compare-row.keep{background:var(--accent-wash)}
   .compare-row.keep .amount{color:var(--accent);font-weight:600}
+
+  /* ---------- scope: what this is and is not ---------- */
+  .scope{margin:26px 0 0;border:1px solid var(--rule);background:var(--paper-2)}
+  .scope > div{padding:20px 22px;border-bottom:1px solid var(--rule)}
+  .scope > div:last-child{border-bottom:0}
+  .scope h3{font:600 12.5px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 11px}
+  .scope ul{margin:0;padding-left:19px;font-size:16px;color:var(--ink-soft)}
+  .scope li{margin-bottom:7px}
+  .scope li:last-child{margin-bottom:0}
+  .scope .no li::marker{color:var(--accent2,#a8551f)}
 
   /* ---------- band ---------- */
   .band{background:var(--accent-wash);border-bottom:1px solid var(--rule)}
@@ -195,6 +228,8 @@
     <a class="wordmark" href="#top"><span class="dot" aria-hidden="true"></span>Signalpen</a>
     <nav class="nav" aria-label="Sections">
       <a href="#what">What you get</a>
+      <a href="#cases">What it's for</a>
+      <a href="#samples">Samples</a>
       <a href="#how">How it works</a>
       <a href="#price">Price</a>
       <a href="#policies">Policies</a>
@@ -208,26 +243,27 @@
   <div class="hero" id="top">
     <div class="wrap hero-grid">
       <div>
-        <p class="eyebrow">Copy for independent local businesses</p>
-        <h1>Three emails and a Google profile that sound like you — not like a template.</h1>
+        <p class="eyebrow">We write the words that help your business get noticed</p>
+        <h1>Good businesses deserve better words.</h1>
         <p class="lede">
-          Signalpen writes the December push for independent businesses: a three-email
-          promo sequence and a rewritten Google Business Profile description,
-          written from your own listings and your own site, ready to paste.
+          Signalpen writes compelling promotional emails and business descriptions
+          that help independent businesses attract customers, promote their
+          services and bring customers back — whenever they need to say
+          something worth saying.
         </p>
         <div class="actions">
-          <a class="btn" href="https://buy.stripe.com/test_aFaeVd7Dj9OH7Qu70YfYY00">Buy the pack — $495</a>
+          <a class="btn" href="https://buy.stripe.com/test_aFaeVd7Dj9OH7Qu70YfYY00">Get the Copywriting Pack — $495</a>
           <a class="btn btn-quiet" href="#audit">Start with a free audit</a>
         </div>
-        <p class="price-note">Paid in full up front. Delivered in 72 hours. Yours to keep and reuse every December.</p>
+        <p class="price-note">Paid in full up front. Delivered in 72 hours. Yours to keep and use for as long as you run the business.</p>
       </div>
 
       <aside class="slip" aria-label="Order summary">
         <h2>The order</h2>
         <dl>
-          <dt>Three promo emails</dt><dd>written</dd>
-          <dt>Google Business Profile description</dt><dd>rewritten</dd>
-          <dt>Revision rounds included</dt><dd>one</dd>
+          <dt>Promotional emails</dt><dd>3 written</dd>
+          <dt>Google Business Profile description</dt><dd>optimized</dd>
+          <dt>Revision rounds included</dt><dd>two</dd>
           <dt>Delivery</dt><dd>72 hours</dd>
           <dt class="total">Total</dt>
           <dd class="total">$495 USD</dd>
@@ -253,39 +289,199 @@
             <div>
               <h3>A three-email promo sequence</h3>
               <p>
-                An early-booking email, a last-call email, and a follow-up — each
-                written to a specific send date and each with a reason to act that
-                is actually true. Subject lines written per business. Copy that
-                pastes into your own email platform without an edit.
+                Three promotional emails written to a campaign: how each one is
+                sent, who it goes to, and the reason to act that is actually
+                true for your business. Subject line, preheader and body for
+                each. Copy that pastes into your own email platform without an
+                edit.
               </p>
             </div>
           </li>
           <li>
             <span class="mark">02</span>
             <div>
-              <h3>A rewritten Google Business Profile description</h3>
+              <h3>An optimized Google Business Profile description</h3>
               <p>
-                The 750-character description on your Google profile, rewritten to
-                say what you do, where you work, and why a local customer should
-                pick you — with the keywords your trade actually gets searched
-                for.
+                The 750-character description on your Google profile, rewritten
+                to say what you do, where you work, and why a local customer
+                should pick you — with the keywords your trade actually gets
+                searched for.
               </p>
             </div>
           </li>
           <li>
             <span class="mark">03</span>
             <div>
-              <h3>One revision round</h3>
+              <h3>Two revision rounds</h3>
               <p>
-                Send your notes once and they get applied. After that, further
-                rounds are $25 each — you will not need them, but it is written
-                down so nobody has to ask.
-              </p>
-              <p class="excluded">
-                Not included, and not sold: social media posts, ad spend, posting
-                on your behalf, photography, menu or service-list rebuilds.
+                Send your notes and they get applied. Two rounds are included;
+                after that, further rounds are $25 each — you will not need
+                them, but it is written down so nobody has to ask.
               </p>
             </div>
+          </li>
+        </ol>
+
+        <div class="scope">
+          <div>
+            <h3>What you are buying</h3>
+            <ul>
+              <li>The words — three promotional emails and one business description.</li>
+              <li>Written from your own listings, your own site and your own trade.</li>
+              <li>Ready to paste into the platform you already use.</li>
+              <li>Yours to keep and reuse for as long as you run the business.</li>
+            </ul>
+          </div>
+          <div class="no">
+            <h3>What you are not buying</h3>
+            <ul>
+              <li>Not email campaign execution — the sending stays with you and your platform.</li>
+              <li>Not list management, list buying, or audience growth.</li>
+              <li>Not posting, publishing or scheduling on your behalf.</li>
+              <li>Not guaranteed results. Copy raises the odds; it does not promise the outcome.</li>
+              <li>Not social media posts, ad spend, photography, or menu rebuilds.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="wrap sec-head">
+      <div class="sec-num">02 — What it's for</div>
+      <div class="sec-body">
+        <h2>One pack, six jobs</h2>
+        <p>
+          The pack is not tied to a season. Three emails is three emails — you
+          are commissioning the number of messages, not a fixed campaign. These
+          are the six jobs independent businesses most often need written.
+        </p>
+        <div class="cases">
+          <div class="case">
+            <span class="what">Customer acquisition</span>
+            <span class="why">Introduce your business to people who have never heard of it — the email that does the introducing instead of a flyer.</span>
+          </div>
+          <div class="case">
+            <span class="what">Promotion</span>
+            <span class="why">Put a specific offer in front of people who already know you. The strongest of the three, and the one most businesses buy first.</span>
+          </div>
+          <div class="case">
+            <span class="what">Customer retention</span>
+            <span class="why">Give the people who already came back a reason to come back again. Cheaper than finding new ones, and usually more profitable.</span>
+          </div>
+          <div class="case">
+            <span class="what">New launch</span>
+            <span class="why">Announce a new service, a new location or a new product to a list that is already warm enough to be interested.</span>
+          </div>
+          <div class="case">
+            <span class="what">Re-engagement</span>
+            <span class="why">Reach the customers who quietly stopped booking, before they have decided they are someone else's customer.</span>
+          </div>
+          <div class="case">
+            <span class="what">Upselling</span>
+            <span class="why">Move the customer who buys the small thing up to the larger one — and say it in a way that does not read as a trap.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="samples">
+    <div class="wrap sec-head">
+      <div class="sec-num">03 — Samples</div>
+      <div class="sec-body">
+        <h2>What the copy actually reads like</h2>
+        <p>
+          Three worked examples, each for a different kind of business. These
+          are the same shape as what you receive: a promotional email and the
+          Google Business Profile description that goes with it.
+        </p>
+        <ol class="specimens">
+          <li>
+            <div class="spec-head">
+              <span class="who">Sablewood Coffee Roasters</span>
+              <span class="trade">Specialty roaster</span>
+              <span class="job">New launch</span>
+            </div>
+            <p class="spec-note">The lot finally arrives; the batch is small and the good part goes first.</p>
+            <div class="spec-block">
+              <p class="spec-label">Subject</p>
+              <p><b>The Colombia we've been waiting for — on the shelf [DATE]</b>
+
+Hi Maya — the lot that finally arrived is the one we've been talking about since spring.
+
+Huila, washed, 88 hours on the raised bed. It tastes like ripe plum and brown sugar, and it holds up in a milk drink, which is where most of us actually are before 9am.
+
+[Date] at the shop. We'll cup it with you if you're there before noon — the batch is 40 kilos, and the good part goes first.
+
+— [OWNER FIRST NAME]
+Sablewood Coffee Roasters</p>
+            </div>
+            <div class="spec-block">
+              <p class="spec-label">Google Business Profile description</p>
+              <p>Sablewood Coffee Roasters roasts single-origin and seasonal blends in [CITY], and ships them wholesale to restaurants and cafés across the region. Ask for the tasting flight — three coffees side by side, brewed for your brew method, with the roast date and the farm on the bag. Wholesale accounts welcome; tell us your volume and we'll tell you what we can hold for you.</p>
+            </div>
+            <p class="spec-fict">Written for a fictional business. Samples use invented businesses so nothing on this page is a real customer.</p>
+          </li>
+          <li>
+            <div class="spec-head">
+              <span class="who">Thistledown Florist</span>
+              <span class="trade">Florist</span>
+              <span class="job">Promotion</span>
+            </div>
+            <p class="spec-note">A standing order is the thing a florist can sell twice — and the email sells the convenience, not the flowers.</p>
+            <div class="spec-block">
+              <p class="spec-label">Subject</p>
+              <p><b>The [DATE] delivery list closes [DATE]</b>
+
+Hi Rosa — the [DATE] delivery list closes [DATE], and it's filling from the top down.
+
+Two things people book us for at this point in the year: the standing order (same flowers, same day, every week, no re-ordering) and the one-off arrangements for [OCCASION].
+
+If you already order from us, the standing order takes two minutes to set up and it removes the annual "did you forget to send flowers" problem.
+
+If you haven't, start with one arrangement and we'll send a photo before it goes out.
+
+Reply "LIST" and I'll send both.
+
+— [OWNER FIRST NAME]
+Thistledown Florist</p>
+            </div>
+            <div class="spec-block">
+              <p class="spec-label">Google Business Profile description</p>
+              <p>Thistledown Florist makes seasonal arrangements, standing weekly orders and event flowers in [NEIGHBOURHOOD], [CITY]. Every bouquet is made to order the day it goes out — no premade bunches from the cooler. Weekly standing orders available, with the option to skip any week and no charge to skip. Wedding and event work by enquiry.</p>
+            </div>
+            <p class="spec-fict">Written for a fictional business. Samples use invented businesses so nothing on this page is a real customer.</p>
+          </li>
+          <li>
+            <div class="spec-head">
+              <span class="who">Northline Strength Co.</span>
+              <span class="trade">Strength &amp; conditioning gym</span>
+              <span class="job">Re-engagement</span>
+            </div>
+            <p class="spec-note">The email gives something away first — the single session — because a gym that only asks for commitment gets no answers.</p>
+            <div class="spec-block">
+              <p class="spec-label">Subject</p>
+              <p><b>Your [NUMBER]-week block ended [DATE]. Here's what to do next.</b>
+
+Hi Sam — your [NUMBER]-week block ended on [DATE], and the thing nobody tells you is that the six weeks after a block is where most people decide whether they come back.
+
+Two options:
+
+1. The [NUMBER]-week block again, same starting weight, three sessions a week.
+2. A single session with [COACH], so you can see where you actually are before you commit to anything.
+
+Option 2 is $40 and it's the one I'd pick if you've been busy. You'll leave with a plan whether or not you sign up for anything.
+
+— [OWNER FIRST NAME]
+Northline Strength Co.</p>
+            </div>
+            <div class="spec-block">
+              <p class="spec-label">Google Business Profile description</p>
+              <p>Northline Strength Co. is a small-group strength and conditioning gym in [NEIGHBOURHOOD], [CITY] — [NUMBER] members per class, coaching that starts with your actual numbers, and a programme built around what you came for rather than what fits the timetable. Six- and twelve-week blocks, plus single sessions if you'd rather start there. [HOURS]</p>
+            </div>
+            <p class="spec-fict">Written for a fictional business. Samples use invented businesses so nothing on this page is a real customer.</p>
           </li>
         </ol>
       </div>
@@ -294,7 +490,7 @@
 
   <section id="how">
     <div class="wrap sec-head">
-      <div class="sec-num">02 — How it works</div>
+      <div class="sec-num">04 — How it works</div>
       <div class="sec-body">
         <h2>Three steps, two business days</h2>
         <p>
@@ -305,7 +501,7 @@
           <li>
             <span class="n">Step one</span>
             <h3>Send the links</h3>
-            <p>Your Google Business Profile link and your website URL. That is all I need to start.</p>
+            <p>Your Google Business Profile link and your website URL, and a line about what you want this campaign to do. That is all I need to start.</p>
           </li>
           <li>
             <span class="n">Step two</span>
@@ -324,7 +520,7 @@
 
   <section id="price">
     <div class="wrap sec-head">
-      <div class="sec-num">03 — Price</div>
+      <div class="sec-num">05 — Price</div>
       <div class="sec-body">
         <h2>$495, once</h2>
         <p>
@@ -338,7 +534,7 @@
             <span class="amount">$1,000 – $2,500</span>
           </div>
           <div class="compare-row">
-            <span class="label">Signalpen — the December push, written once</span>
+            <span class="label">Signalpen — the copy, written once</span>
             <span class="amount">$495</span>
           </div>
           <div class="compare-row keep">
@@ -367,7 +563,7 @@
 
   <section id="policies">
     <div class="wrap sec-head">
-      <div class="sec-num">04 — Policies</div>
+      <div class="sec-num">06 — Policies</div>
       <div class="sec-body">
         <h2>The boring parts, in writing</h2>
         <div class="policies">
@@ -375,12 +571,13 @@
             <h3>Delivery</h3>
             <p>
               Delivered within 72 hours of receiving your Google Business Profile
-              link and website URL. The clock starts when the material is in
-              hand, so send both links together.
+              link, your website URL and a note about what the campaign should
+              do. The clock starts when the material is in hand, so send it
+              together.
             </p>
             <h3>Revisions</h3>
             <p>
-              One revision round is included. Send your notes once and they are
+              Two revision rounds are included. Send your notes and they are
               applied. Additional rounds are $25 each and are billed only after
               you approve them.
             </p>
@@ -390,9 +587,9 @@
             <p>
               Because payment is taken in full up front, the pack is refundable
               in full if Signalpen cannot deliver within 72 hours of receiving
-              your links, or if the delivered work is materially different from
-              what is described on this page. Send a note and it is processed
-              without argument.
+              your material, or if the delivered work is materially different
+              from what is described on this page. Send a note and it is
+              processed without argument.
             </p>
             <h3>Disputes</h3>
             <p>
@@ -414,15 +611,15 @@
 
   <section id="contact">
     <div class="wrap sec-head">
-      <div class="sec-num">05 — Contact</div>
+      <div class="sec-num">07 — Contact</div>
       <div class="sec-body">
         <h2>Talk to a person</h2>
         <div class="contact-grid">
           <div>
             <ul class="contact-list">
               <li><span class="k">Email</span><span class="v"><a href="mailto:hello@signalpen.com">hello@signalpen.com</a></span></li>
-              <li><span class="k">Based in</span><span class="v">Austin, Texas</span></li>
-              <li><span class="k">Hours</span><span class="v">Mon–Fri, 9am–6pm CT</span></li>
+              <li><span class="k">Mailing address</span><span class="v">Austin, Texas</span></li>
+              <li><span class="k">Replies</span><span class="v">within one business day</span></li>
             </ul>
             <address>
               <span class="name">Signalpen</span><br>
@@ -462,8 +659,10 @@
       </div>
       <p class="fine">
         © 2026 Signalpen. Prices in USD. Payment is taken in full up front and
-        the pack is delivered within 72 hours of receiving your links. The
-        email and Google Business Profile copy is yours to keep and reuse.
+        the pack is delivered within 72 hours of receiving your material. You
+        get the words; sending, scheduling and list management stay with you and
+        your platform, and no marketing result is guaranteed. The email and
+        Google Business Profile copy is yours to keep and reuse.
       </p>
     </div>
   </div>
